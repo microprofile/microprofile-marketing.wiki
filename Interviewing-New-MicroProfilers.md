@@ -10,7 +10,7 @@ This wiki is populated and adjusted by the MicroProfilers who volunteered to own
 
 **Logistics**
 
-1. Submit a MP issue to announce your plans to own an inteview
+1. Submit a MP issue to announce your plans to own a welcoming interview
 * [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
 2. The MP_Interviews folder enables effective content collaboration 
 * [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
