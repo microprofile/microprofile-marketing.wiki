@@ -1,14 +1,15 @@
 # A fun MicroProfilers' Welcoming Initiave
 
-The very first iteration was completed by MicroProfiler [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
+The very first iteration was completed by MicroProfilers [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
 
-This page is populated and adjusted by the two MicroProfilers who volunteer to own the very first iteration and the future MicroProfilers who want to participate. 
+This wiki is populated and adjusted by the MicroProfilers who volunteered to own the very first iteration (June 2019) and any future MicroProfilers who may choose to participate & as they do adjust the baseline on how to. :) 
 
-Suggested Questions:
+**Suggested Interview Questions**
 
 1. 
 
-**Logistics: **
+**Logistics**
+
 1. Submit a MP issue to announce your plans to own an inteview
 * [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
 2. The MP_Interviews folder enables effective content collaboration 
@@ -21,8 +22,6 @@ Suggested Questions:
 ** _name_: [Media social Design] Interview Onboarding [Interviewee] for MP Blog. _description_: link to wp blog and twitter handles of interviewee and interviewer 
 5. Twitter Description for Marketing/Design team:
 > #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
-
-* Interview Onboarding Feature requires a MP branded design
 
 **Interviewee Requirements for Wordpress**
 1. Photo
