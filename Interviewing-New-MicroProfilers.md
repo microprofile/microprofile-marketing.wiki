@@ -21,7 +21,10 @@ The steps below are adjusted by the 2 MicroProfilers who volunteered for the ver
 4. Social Media push: 
 * after the completion of the _internal review work_, last step is sent by whomever is the volunteer WP Editor. She/he submits a new git ticket 
 ** _name_: [Media social Design] Interview Onboarding [Interviewee] for MP Blog. _description_: link to wp blog and twitter handles of interviewee and interviewer 
-5. Twitter Description for Marketing/Design team:
+5. Social Media Message Template: 
+for Marketing/Design team
+***
+
 > #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
 
 **Interviewee Requirements for Wordpress**
