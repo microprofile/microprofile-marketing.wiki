@@ -7,9 +7,9 @@ The steps below are adjusted by the 2 MicroProfilers who volunteered for the ver
 
 **Suggested Interview Questions**
 
-* The onboarding interview template is available for copy/paste usage under the MP>Content>Interview folder:
-[Onboarding Interview Template]
-(https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
+* The onboarding [Onboarding Interview Template](https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
+ is available for copy/paste under the MP>Content>Interview folder
+
 * The template contains 2 sections:
 1. Suggested questions
 2. Blog outline that transfers  Q&A into a fluid interview (if desired)
@@ -37,6 +37,7 @@ End: #MicroProfilersVoices & [#sharingIScaring #OSS= optional is link of blog pe
 > #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
 
 **Interviewee Requirements for Wordpress**
+Handled by the Enterviewer who imports the interview or/blog into WordPress
 1. Photo
 2. Short bio
 3. Twitter &/or Gith ID
