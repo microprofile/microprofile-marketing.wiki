@@ -6,12 +6,25 @@ This page is populated and adjusted by the two MicroProfilers who volunteer to o
 
 Suggested Questions:
 
-Logistics: 
-1. Drive [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
-2. wordPress ...
+1. 
 
-Interviewers Requirements:
+**Logistics: **
+1. Submit a MP issue to announce your plans to own an inteview
+* [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
+2. The MP_Interviews folder enables effective content collaboration 
+* [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
+* _Internal review work_ is done to publish the interview, the activity is traced via the original git issue
+3. WordPress Import
+ *  follow the same steps of Contributing to the [Become a MicroProfile Author](https://github.com/microprofile/wpsite)
+4. Social Media push: 
+* after the completion of the _internal review work_, last step is sent by whomever is the volunteer WP Editor. She/he submits a new git ticket 
+** _name_: [Media social Design] Interview Onboarding [Interviewee] for MP Blog. _description_: link to wp blog and twitter handles of interviewee and interviewer 
+5. Twitter Description for Marketing/Design team:
+> #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
+
+* Interview Onboarding Feature requires a MP branded design
+
+**Interviewee Requirements for Wordpress**
 1. Photo
 2. Short bio
 3. Twitter &/or Gith ID
-
