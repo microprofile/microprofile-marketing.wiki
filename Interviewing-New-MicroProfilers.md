@@ -1,4 +1,4 @@
-# A fun MicroProfile Welcoming Initiave
+# A fun MicroProfilers' Welcoming Initiave
 
 The very first iteration was completed by MicroProfiler [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
 
