@@ -1,8 +1,9 @@
 # A fun MicroProfilers' Welcoming Initiave
 
-The very first iteration was completed by MicroProfilers [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
+The very [first Interview- add link of blog here] about the Onboarding of a new MicroProfiler was completed by [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
 
-This wiki is populated and adjusted by the MicroProfilers who volunteered to own the very first iteration (June 2019) and any future MicroProfilers who may choose to participate & as they do adjust the baseline on how to. :) 
+This wiki is populated to enable anyone to conduct such interviews.
+The steps below are adjusted by the 2 MicroProfilers who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
 
 **Suggested Interview Questions**
 
