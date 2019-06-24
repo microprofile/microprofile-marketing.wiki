@@ -14,7 +14,7 @@ The steps below are adjusted by the 2 MicroProfilers who volunteered for the ver
 * The onboarding [Onboarding Q&A Template](https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
  is available for copy/paste under the MP>Content>Interview folder
 
-**Logistics handled by Interviewer & Interviewee**
+## **Logistics handled by Interviewer & Interviewee**
 
 1. _informing ticket_: Submit a MP issue to announce your plans to own a welcoming interview. 
 * [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
@@ -29,7 +29,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 2. Short bio
 3. Twitter &/or Gith ID
 
-**Logistics handled by Interviewer & WordPress Admin volunteer**
+## **Logistics handled by WordPress Admin volunteer**
 
 4. Social Media push:
   
@@ -39,9 +39,9 @@ Handled by the Enterviewer when blog is imported to WordPress
  ``link to WordPress blog 
  ``twitter handles of interviewee and interviewer 
 
-**Logistics handled by Branding team**
+## **Logistics handled by Designer**
 
-5.  Social Media Message Template: 
+5.  Social Media Message Specification Template: 
 
 ***
 **required hashtags**: 
@@ -51,7 +51,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 > #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
 
-**End Result: MP Social Media Formal push**
+# **End Result**
 
 6.  Interview gets pushed via all the MP social media channels 
 7.  that results on both git tickets closing:
