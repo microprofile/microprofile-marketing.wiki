@@ -30,12 +30,12 @@ Handled by the Enterviewer who imports the interview or/blog into WordPress
 3. Twitter &/or Gith ID
 
 **Logistics to participate by Interviewer & WordPress Admin volunteer**
-4. Social Media push: 
+4.  Social Media push: 
 * WordPress Admin working with the review process of the interview submits a [git ticket](https://github.com/eclipse/microprofile-marketing/issues) to trigger formal Media push coverage
 ticket's name: [Interview Onboarding [Interviewee Name] for Wordpress:
  ``link to WordPress blog 
  ``twitter handles of interviewee and interviewer 
-5. Social Media Message Template: 
+5.  Social Media Message Template: 
 for Marketing/Design team
 ***
 **required hashtags**: 
@@ -45,7 +45,7 @@ End: #MicroProfilersVoices & [#sharingIScaring #OSS= optional is link of blog pe
 > #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
 
 **Social Media Push**
-6. Interview gets pushed via MP social media: Twitter... 
-7. both tickets:
+6.  Interview gets pushed via MP social media: Twitter... 
+7.  both tickets:
 * orgininal git issue _ is closed by Interviewee or interviewer with the link of the blog interview
 * media git issue _ is closed by whomever pushes the interview via MP social media 
