@@ -1,4 +1,4 @@
-# A fun MicroProfilers' Welcoming Initiave
+# A fun MicroProfilers' Welcoming Initiative
 
 The very [first Interview- add link of blog here] about the Onboarding of a new MicroProfiler was completed by [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
 
