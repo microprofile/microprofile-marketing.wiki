@@ -1,6 +1,6 @@
 # A fun MicroProfilers' Welcoming Initiative
 
-The very [first Interview- add link of blog here] about the Onboarding of a new MicroProfiler was completed by [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
+The very [Alex Lewis into MicroProile](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) about the Onboarding of a new MicroProfiler was completed by [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
 
 This wiki is populated to enable anyone to conduct such interviews.
 The steps below are adjusted by the 2 MicroProfilers who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
@@ -31,7 +31,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 ## **Logistics handled by WordPress Admin volunteer**
 
-4. Social Media push:
+4. Social Media push: [example tweet](https://twitter.com/MicroProfileIO/status/1144245946743607296)
   
 * _media ticket_: WordPress Admin collaborating in the final steps of the interview submits a [ticket](https://github.com/eclipse/microprofile-marketing/issues) that triggers MP formal Media push coverage
 
