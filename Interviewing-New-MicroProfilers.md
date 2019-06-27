@@ -44,8 +44,8 @@ Handled by the Enterviewer when blog is imported to WordPress
 5.  Social Media Message Specification Template: 
 
 ***
-**required hashtags**: 
-* Start: #MicroProfilersInterview
+**suggested hashtags**: 
+* Start: MicroProfileCommunity; #MicroProfilersInterview
 * End: #MicroProfilersVoices 
 * [#sharingIScaring #OSS= optional is link of blog permits]
 
