@@ -1,9 +1,9 @@
 # A fun MicroProfilers' Welcoming Initiative
 
- [Alex Lewis into MicroProile](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) about the Onboarding of a new MicroProfiler was completed by [Edwin Derks](https://twitter.com/edwinderks)& [Alex Lewis](https://twitter.com/seekingbinary)
+ [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) launches the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
 
-This wiki is populated to enable anyone to conduct such interviews.
-The steps below are adjusted by the 2 MicroProfilers who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
+_Note_: This wiki is populated to enable anyone to conduct such fun interviews.
+The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
 
 **Suggested Interview Questions & Blog Template**
 
