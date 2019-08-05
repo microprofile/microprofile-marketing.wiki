@@ -31,7 +31,7 @@ First:
 * Writer accepts or declines feedback
 * document versions are kept under the Archived folder as progressed is made
 
-### Design: feedback loop has ended and document is better
+### Design: feedback loop has ended and document is perfected
 * Writer believes that document is ready for design step
 * git is used to state that & further update on future work 
 * whomever designer is able and ready to jump to the project- goes for it
@@ -42,7 +42,7 @@ First:
 * copyright & not known stuff is stated clearly via the git issue
 * usually 3 people are working together at this point, example: Writer (Lars), Designer (Ryan) & Broker (Amelia)
 * many iterations will be owned creating newest documents, using PDF collaboration  
-* broker owns follow ups with designer via git and if needed via video calls- show and tell. the write is welcomed to attend, if possible
+* broker owns follow ups with designer via git and if needed via video calls- show and tell. the writer is welcomed to attend, if possible
 * broker approves final draft
 
 ### MP Website: Designer & Broker
