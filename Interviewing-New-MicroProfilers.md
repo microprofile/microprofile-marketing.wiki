@@ -29,9 +29,11 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
 
 2. The MP_Interviews folder enables effective content collaboration 
 * [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
-* _Internal review work_ is done to publish the interview, the activity is traced via the original git issue
+* copy and move to [MP><MP Interview Folder](https://drive.google.com/drive/folders/1xjzdU_U-nXNpg9jlweo6MPXcmhrfhlrc) your interview document
 
-3. WordPress Import
+ _Internal copy/edit work_ is done in the draft word document. The activity is traced as needed also via the original git issue
+
+3. WordPress Import by Interviewer
  *  follow the same steps of Contributing to the [Become a MicroProfile Author](https://github.com/microprofile/wpsite)
 
 **Interviewee Requirements for Wordpress**
@@ -39,13 +41,13 @@ Handled by the Enterviewer when blog is imported to WordPress
 1. Interviewee Photo
 2. Interviewee Short bio
 3. Interviewee Twitter &/or Gith ID
-4. Use the blog header template 
+4. Use the blog [MP-Interview-Blog TopImagie.jpn](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2) 
 
 ## **Logistics handled by WordPress Admin volunteer &/or designer who has access to twitter management**
 
 4. word-press final review: add appropriate links to blog.
-* company names
-* twitter handles of everyone mentioned
+* company names & events, etc
+* twitter handles of everyone mentioned in the Q&A or blog
 * anything relevant that helps the reader know more about Interviewee and MicroProfile on oneGO.
 
 5. Social Media [Twitter Media Example](https://twitter.com/MicroProfileIO/status/1161665029365743622?s=20): 
@@ -68,7 +70,15 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 # **End Result**
 
-6.  Interview gets pushed via all the MP social media channels by designer or admin to Twitter
+6.  Interview gets pushed via all the MP social media channels 
 7.  that results on both git tickets closing:
 * _informing ticket_ closed by Interviewee or interviewer with the link of the blog interview
-* _media ticket_  closed by whomever branding Microprofiler 
+* _media ticket_  closes
+* Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
+
+** Email TO: (interviewee & interviewer) email addresses
+** Email Ccd:  microprofile@googlegroups.com
+** Subject of email: [MicroProfileInterview annoucement] Edwin D. shares his experience about on-boarding into MP with David S. 
+** Content of email: 
+*** Twitter push:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
+** your own personal signature on the announcement
