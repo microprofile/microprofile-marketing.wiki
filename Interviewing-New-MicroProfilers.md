@@ -12,7 +12,7 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
 * The template contains 3 sections:
 1. Suggested questions
 2. Blog outline that transfers  Q&A into a fluid interview (if desired)
-3. template designs for blog header via WordPress & media push design 
+3. template [link here] designs for blog header via WordPress & media push design 
 
 * The onboarding [Onboarding Q&A Template](https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
  is available for copy/paste under the MP>Content>Interview folder
@@ -20,12 +20,17 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
 ## **Logistics handled by Interviewer & Interviewee**
 
 1. _informing ticket_: Submit a MP issue to announce your plans to own a welcoming interview. It is great if that ticket is added in the MP [MP Community Hangout Agenda](:https://docs.google.com/document/d/16v3jVkcDzVz9BVU5aGEzPVbK-a8BIx7S1gbqToVUaLs/edit) as a "general" informing fun. No need to explain further. 
-* [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
+
+* [Alex's Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93)
+*  [Edwin's Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/161#issuecomment-521296540)
+
 2. The MP_Interviews folder enables effective content collaboration 
 * [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
 * _Internal review work_ is done to publish the interview, the activity is traced via the original git issue
+
 3. WordPress Import
  *  follow the same steps of Contributing to the [Become a MicroProfile Author](https://github.com/microprofile/wpsite)
+
 **Interviewee Requirements for Wordpress**
 Handled by the Enterviewer when blog is imported to WordPress
 1. Interviewee Photo
@@ -46,11 +51,11 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 ## **Logistics handled by Designer**
 
-5.  Social Media Message Template: 
+5.  Social Media Message Template [link]: 
 
 ***
 ** hashtags**: 
-* Start: #MicroProfilersInterview
+* Start: #MicroProfilersInterview [link of twitter example] 
 
 > #MicroProfileInterview:[interviewee twitter]shares his/her experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
 
