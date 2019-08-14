@@ -82,5 +82,5 @@ Handled by the Enterviewer when blog is imported to WordPress
 *  Subject of email: [MicroProfileInterview annoucement] Edwin D. shares his experience about on-boarding into MP with David S. 
 *  Content of email: 
 
-** _Twitter push_:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
-**  _misc:_ your own personal signature on the announcement
+1.  _MP Twitter push_:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
+2.   _misc:_ your own personal signature on the announcement
