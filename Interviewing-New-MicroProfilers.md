@@ -9,16 +9,17 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
 
 **Suggested Interview Questions & Blog Template**
 
-* The template contains 2 sections:
+* The template contains 3 sections:
 1. Suggested questions
 2. Blog outline that transfers  Q&A into a fluid interview (if desired)
+3. template designs for blog header via WordPress & media push design 
 
 * The onboarding [Onboarding Q&A Template](https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
  is available for copy/paste under the MP>Content>Interview folder
 
 ## **Logistics handled by Interviewer & Interviewee**
 
-1. _informing ticket_: Submit a MP issue to announce your plans to own a welcoming interview. 
+1. _informing ticket_: Submit a MP issue to announce your plans to own a welcoming interview. It is great if that ticket is added in the MP [MP Community Hangout Agenda](:https://docs.google.com/document/d/16v3jVkcDzVz9BVU5aGEzPVbK-a8BIx7S1gbqToVUaLs/edit) as a "general" informing fun. No need to explain further. 
 * [First Onboarding Interview ticket](https://github.com/eclipse/microprofile-marketing/issues/93) 
 2. The MP_Interviews folder enables effective content collaboration 
 * [MicroProfile Interview Folder](https://drive.google.com/drive/folders/1kjIWAs_mDMlAwkGU0SVezftSBfeuikfp)
