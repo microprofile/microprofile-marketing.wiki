@@ -1,6 +1,8 @@
-# A fun MicroProfilers' Welcoming Initiative
+# A fun chain-MicroProfilers' Welcoming Initiative
 
  [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) launches the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
+
+## Follows 2nd interview by Edwin as the interviewee! :) 
 
 _Note_: This wiki is populated to enable anyone to conduct such fun interviews.
 The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
@@ -25,35 +27,35 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
  *  follow the same steps of Contributing to the [Become a MicroProfile Author](https://github.com/microprofile/wpsite)
 **Interviewee Requirements for Wordpress**
 Handled by the Enterviewer when blog is imported to WordPress
-1. Photo
-2. Short bio
-3. Twitter &/or Gith ID
+1. Interviewee Photo
+2. Interviewee Short bio
+3. Interviewee Twitter &/or Gith ID
+4. Use the blog header template 
 
-## **Logistics handled by WordPress Admin volunteer**
+## **Logistics handled by WordPress Admin volunteer &/or designer who has access to twitter management**
 
-4. Social Media push: [example tweet](https://twitter.com/MicroProfileIO/status/1144245946743607296)
+4. word-press final review: add appropriate links to blog.
+* company names
+* twitter handles of everyone mentioned
+* anything relevant that helps the reader know more about Interviewee and MicroProfile on oneGO.
+
+5. Social Media push: [example tweet](https://twitter.com/MicroProfileIO/status/1144245946743607296)
   
-* _media ticket_: WordPress Admin collaborating in the final steps of the interview submits a [ticket](https://github.com/eclipse/microprofile-marketing/issues) that triggers MP formal Media push coverage
-
-``ticket's name: [Interview Onboarding [Interviewee Name] for Wordpress
- ``link to WordPress blog 
- ``twitter handles of interviewee and interviewer 
+* _media ticket is the original ticket_: WordPress Admin collaborating in the final steps of the interview uses same ticket to collaborate with whomever is going to publish the twitter media message. 
 
 ## **Logistics handled by Designer**
 
-5.  Social Media Message Specification Template: 
+5.  Social Media Message Template: 
 
 ***
-**suggested hashtags**: 
-* Start: MicroProfileCommunity; #MicroProfilersInterview
-* End: #MicroProfilersVoices 
-* [#sharingIScaring #OSS= optional is link of blog permits]
+** hashtags**: 
+* Start: #MicroProfilersInterview
 
-> #MicroProfilersInterview💛with [Interviewee first and name][Twitter or Git ID]& [Interviewer first and name] introduces [first name of interviewee]'s #OSSadventure into the #MicroProfileEcosystem! [first name of interviewee]provides a candid retrospective on [his/her] adoption & contributions to the @MicroProfileIO project! #MicroProfilersVoices #sharingIScaring #OSS
+> #MicroProfileInterview:[interviewee twitter]shares his/her experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
 
 # **End Result**
 
-6.  Interview gets pushed via all the MP social media channels 
+6.  Interview gets pushed via all the MP social media channels by designer or admin to Twitter
 7.  that results on both git tickets closing:
 * _informing ticket_ closed by Interviewee or interviewer with the link of the blog interview
 * _media ticket_  closed by whomever branding Microprofiler 
