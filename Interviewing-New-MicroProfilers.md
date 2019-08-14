@@ -12,7 +12,7 @@ The steps below are populated by the actions of the 2 MicroProfilers, who volunt
 * The template contains 3 sections:
 1. Suggested questions
 2. Blog outline that transfers  Q&A into a fluid interview (if desired)
-3. template [link here] designs for blog header via WordPress & media push design 
+3. [Template designs](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2) for blog header via WordPress & media push design 
 
 * The onboarding [Onboarding Q&A Template](https://docs.google.com/document/d/1dZvaL6l_6LEeILIxjdlp1EqWL6rZHZdXkTOZ33Q784o/edit#heading=h.4aheb58p1ujd)
  is available for copy/paste under the MP>Content>Interview folder
@@ -49,13 +49,15 @@ Handled by the Enterviewer when blog is imported to WordPress
   
 * _media ticket is the original ticket_: WordPress Admin collaborating in the final steps of the interview uses same ticket to collaborate with whomever is going to publish the twitter media message. 
 
+* [Template designs](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2) 
+
 ## **Logistics handled by Designer**
 
 5.  Social Media Message Template [link]: 
 
 ***
-** hashtags**: 
-* Start: #MicroProfilersInterview [link of twitter example] 
+ 
+* [link of twitter example] 
 
 > #MicroProfileInterview:[interviewee twitter]shares his/her experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
 
