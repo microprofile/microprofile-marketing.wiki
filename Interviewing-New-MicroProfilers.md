@@ -74,11 +74,12 @@ Handled by the Enterviewer when blog is imported to WordPress
 7.  that results on both git tickets closing:
 * _informing ticket_ closed by Interviewee or interviewer with the link of the blog interview
 * _media ticket_  closes
-* Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
 
-** Email TO: (interviewee & interviewer) email addresses
-** Email Ccd:  microprofile@googlegroups.com
-** Subject of email: [MicroProfileInterview annoucement] Edwin D. shares his experience about on-boarding into MP with David S. 
-** Content of email: 
-*** Twitter push:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
+8.  Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
+
+*  Email TO: (interviewee & interviewer) email addresses
+*  Email Ccd:  microprofile@googlegroups.com
+*  Subject of email: [MicroProfileInterview annoucement] Edwin D. shares his experience about on-boarding into MP with David S. 
+*  Content of email: 
+** Twitter push:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
 ** your own personal signature on the announcement
