@@ -2,7 +2,10 @@
 
  [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) launches the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
 
-## Follows 2nd interview by Edwin as the interviewee! :) 
+### Follows:
+
+*  [Edwin's Interview](bit.ly/2Z2ePZz) by David as the interviewer! :) 
+* [David's twitter re-post](https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20)
 
 _Note_: This wiki is populated to enable anyone to conduct such fun interviews.
 The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
@@ -45,7 +48,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 * twitter handles of everyone mentioned
 * anything relevant that helps the reader know more about Interviewee and MicroProfile on oneGO.
 
-5. Social Media push: [example tweet](https://twitter.com/MicroProfileIO/status/1144245946743607296)
+5. Social Media [Twitter Media Example](https://twitter.com/MicroProfileIO/status/1161665029365743622?s=20): 
   
 * _media ticket is the original ticket_: WordPress Admin collaborating in the final steps of the interview uses same ticket to collaborate with whomever is going to publish the twitter media message. 
 
@@ -53,11 +56,13 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 ## **Logistics handled by Designer**
 
-5.  Social Media Message Template [link]: 
+5.  Social Media Message Template 
+
+* [Template designs](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2)
 
 ***
  
-* [link of twitter example] 
+* [twitter example](https://twitter.com/MicroProfileIO/status/1161665029365743622?s=20) 
 
 > #MicroProfileInterview:[interviewee twitter]shares his/her experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
 
