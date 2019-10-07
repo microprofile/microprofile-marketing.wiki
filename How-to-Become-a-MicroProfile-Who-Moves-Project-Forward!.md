@@ -1,1 +1,1 @@
-#data
+[[Git Issue] Contributor's/Committer Must know Guidelines #12](https://github.com/eclipse/microprofile-marketing/issues/12)
