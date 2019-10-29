@@ -10,3 +10,21 @@ MicroProfile prioritizes scaling its process to enable the _how to_ get releases
 ## # Step two:
 
 ## # Step ...
+
+## # Branding side ...
+###  Website:
+####  Step 1: Create new release images for MP Website 
+* Home page:(Release Card)
+* blog post (Page Header Image)
+####  Step 2: Update links & text on "home page" 
+* 1st card "Now Available..." 
+* 3rd card "Release Card" 
+* _This information should be given in a Git ticket. (Link, headline, subtext for release card)_
+
+###  Social Media:
+####  Create Image for Twitter 
+* Same image used for "Release Card" 
+* Content (headline and subtext) can be taken from the information given for the website release update
+
+
+ 
