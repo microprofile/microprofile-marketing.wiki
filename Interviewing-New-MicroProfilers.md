@@ -66,21 +66,21 @@ Handled by the Enterviewer when blog is imported to WordPress
  
 * [twitter example](https://twitter.com/MicroProfileIO/status/1161665029365743622?s=20) 
 
-> #MicroProfileInterview:[interviewee twitter]shares his/her experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
+> #MicroProfileInterview:[interviewee twitter]shares [his/her] experience about on-boarding into @MicroProfileIO with [interviewer twitter]. [interviewee's Name] provides valuable input in optimizing the welcoming process & hopefully inspires you to join as a member too. [link of interview]
 
 # **End Result**
 
 6.  Interview gets pushed via all the MP social media channels 
 7.  that results on both git tickets closing:
-* _informing ticket_ closed by Interviewee or interviewer with the link of the blog interview
-* _media ticket_  closes
+* _media ticket_  closes by the MicroProfiler who pushes via media the blog
 
 8.  Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
 
-*  Email TO: (interviewee & interviewer) email addresses
-*  Email Ccd:  microprofile@googlegroups.com
-*  Subject of email: [MicroProfileInterview annoucement] Edwin D. shares his experience about on-boarding into MP with David S. 
+*  Email to:  microprofile@googlegroups.com 
+*  Email Bccd: interviewee & interviewer email addresses
+*  Subject of email: [MicroProfileInterview announcement] [Interviewee full name] shares on-boarding into MP with [Interviewer full name]
 *  Content of email: 
 
 1.  _MP Twitter push_:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
-2.   _misc:_ your own personal signature on the announcement
+2.  [link] of the git issue
+3. You, the reader--  if you want to become a part of the MP - Onboarding Sharing JUST check out [how- link to this page]!
