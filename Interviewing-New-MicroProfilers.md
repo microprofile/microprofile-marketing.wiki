@@ -81,6 +81,6 @@ Handled by the Enterviewer when blog is imported to WordPress
 *  Subject of email: [MicroProfileInterview announcement] [Interviewee full name] shares on-boarding into MP with [Interviewer full name]
 *  Content of email: 
 
-1.  _MP Twitter push_:  https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20
+1.  _MP Twitter push_: [example: https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20]
 2.  [link] of the git issue
 3. You, the reader--  if you want to become a part of the MP - Onboarding Sharing JUST check out [how- link to this page]!
