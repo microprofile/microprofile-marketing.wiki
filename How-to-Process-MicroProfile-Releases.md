@@ -5,11 +5,7 @@ For example the trainee from MP 3.1 will be the trainer for Mp 3.2... etc.
 Why same philosophy as decided on the Community call? 
 MicroProfile prioritizes scaling its process to enable the _how to_ get releases out aka: wordpress as a blog annoucement, using today's draft template & its push the blog via social media.  
 
-## # Step one:
-
-## # Step two:
-
-## # Step ...
+# [General_READme via Mktg_drive](https://docs.google.com/document/d/1YpP7dleZ67US4hkugUQXZZyOqtK3ZO-64Sk0TR4n30w/edit)
 
 ## # Branding side ...
 ###  Website:
