@@ -4,7 +4,7 @@
 
 ### Follows:
 
-*  [Edwin's Interview](bit.ly/2Z2ePZz) by David as the interviewer! :) 
+*  [Edwin's Interview](https://microprofile.io/2019/08/14/onboarding-interview-edwin-derks-into-microprofile/) by David as the interviewer! :) 
 * [David's twitter re-post](https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20)
 * [David S' interview by Cesar Hernandez - interviewer](https://microprofile.io/2019/10/31/onboarding-interview-david-salter-into-microprofile/)
 ... on next Cesar> so on
