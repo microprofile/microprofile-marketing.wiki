@@ -6,6 +6,8 @@
 
 *  [Edwin's Interview](bit.ly/2Z2ePZz) by David as the interviewer! :) 
 * [David's twitter re-post](https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20)
+* [David S' interview by Cesar Hernandez - interviewer](https://microprofile.io/2019/10/31/onboarding-interview-david-salter-into-microprofile/)
+... on next Cesar> so on
 
 _Note_: This wiki is populated to enable anyone to conduct such fun interviews.
 The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
