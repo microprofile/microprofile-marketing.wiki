@@ -58,7 +58,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 * [Template designs](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2) 
 
-## **Logistics handled by Designer**
+## **Logistics handled by Designer &/or WordPress Editor**
 
 5.  Social Media Message Template 
 
@@ -72,17 +72,17 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 # **End Result**
 
-6.  Interview gets pushed via all the MP social media channels 
+6.  Interview gets pushed via all the MP social media channels, Twitter focus 
 7.  that results on both git tickets closing:
 * _media ticket_  closes by the MicroProfiler who pushes via media the blog
 
 8.  Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
 
 *  Email to:  microprofile@googlegroups.com 
-*  Email Bccd: interviewee & interviewer email addresses
+*  Email Bccd: interviewee & interviewer email addresses, if available
 *  Subject of email: [MicroProfileInterview announcement] [Interviewee full name] shares on-boarding into MP with [Interviewer full name]
 *  Content of email: 
 
-1.  _MP Twitter push_: [example: https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20]
+1.  _MP Twitter push link_: [example: https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20]
 2.  [link] of the git issue
-3. You, the reader--  if you want to become a part of the MP - Onboarding Sharing JUST check out [how- link to this page]!
+3. You, the reader--  if you want to become a part of the MP - Onboarding Interview Sharing JUST check out [how- link to this page]!
