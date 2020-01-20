@@ -83,10 +83,9 @@ Handled by the Enterviewer when blog is imported to WordPress
 *  Subject of email: [MicroProfileInterview announcement] [Interviewee full name] shares on-boarding into MP with [Interviewer full name]
 *  Content of email: 
 
-MicroProfilers #sharingIScaring introduces the first 2020 MP<>MP onboarding interview with [Twitter handle or git ID of Interviewee & Twitter handle or git ID of Interviewer]
+MicroProfilers #sharingIScaring introduces MP<>MP on-boarding interview with [Twitter handle or git ID of Interviewee & Twitter handle or git ID of Interviewer]
 
 1. MP Twitter push [link]
 2. Git issue [link]
 3. YOU, the MicroProfiler reader, who might want to become a part of the MP Onboarding Interview Sharing, do check out the [Friendly Guidelines- link this page]!
 Bcc: interviewee's name & interviewer's name!:) 
-
