@@ -1,18 +1,24 @@
-# A fun chain-MicroProfilers' Welcoming Initiative
+# MicroProfiler to MicroProflier Interviews
 
- [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) launches the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
-
-### Follows:
-
+ * fun chain-MicroProfilers' Welcoming Initiative that welcomes anyone contributing to MP to participate.
+ * This wiki is populated to enable anyone to conduct such fun interviews.
+The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
+ 
+## Tracing how it got started:
+*  [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) helped launch the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
 *  [Edwin's Interview](https://microprofile.io/2019/08/14/onboarding-interview-edwin-derks-into-microprofile/) by David as the interviewer! :) 
 * [David's twitter re-post](https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20)
 * [David S' interview by Cesar Hernandez - interviewer](https://microprofile.io/2019/10/31/onboarding-interview-david-salter-into-microprofile/)
-... on next Cesar> so on
 
-_Note_: This wiki is populated to enable anyone to conduct such fun interviews.
-The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
+# MP<>MP onboarding interviews thus far:
 
-**Suggested Interview Questions & Blog Template**
+* [Alex Lewis Onboarding Interview:](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/)  
+* [Edwin Derks Onboarding Interview](https://microprofile.io/2019/08/14/onboarding-interview-edwin-derks-into-microprofile/)
+* [David Salter Onboarding Interview](https://microprofile.io/2019/10/31/onboarding-interview-david-salter-into-microprofile/)
+* [Martin Stefanko Onboarding Interview](https://microprofile.io/2020/01/20/onboarding-interview-martin-stefanko-into-microprofile/)
+
+
+# Suggested Interview Questions & Blog Template
 
 * The template contains 3 sections:
 1. Suggested questions
@@ -43,7 +49,8 @@ Handled by the Enterviewer when blog is imported to WordPress
 1. Interviewee Photo
 2. Interviewee Short bio
 3. Interviewee Twitter &/or Gith ID
-4. Use the blog [MP-Interview-Blog TopImagie.jpn](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2) 
+4. Use the blog [MP-Interview-Blog TopImagie.jpn](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2)
+5. Submit a PR to MP<>MP onboarding interview, **HERE**, adding the blog link to the MP<>MP onboarding interviews thus far section 
 
 ## **Logistics handled by WordPress Admin volunteer &/or designer who has access to twitter management**
 
