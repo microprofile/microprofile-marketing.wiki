@@ -1,8 +1,9 @@
 # MicroProfiler to MicroProflier Interviews
 
- * fun chain-MicroProfilers' Welcoming Initiative that welcomes anyone contributing to MP to participate.
- * This wiki is populated to enable anyone to conduct such fun interviews.
-The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
+ * fun chain-MicroProfilers' Welcoming Initiative that invites anyone contributing to this project ecosystem to join by #sharingIScaring participation.
+ * This wiki is populated to enable anyone to conduct such fun interviews & simplify its steps.
+ * The steps below were populated by the actions of the 2 MicroProfilers, who volunteered for the very first MP<>MP interview iteration published on June 2019. 
+ * Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
  
 ## FUN Chain Tracing: how it got started
 *  [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) helped launch the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
