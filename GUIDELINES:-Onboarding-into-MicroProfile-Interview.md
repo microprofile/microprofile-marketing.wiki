@@ -67,7 +67,7 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 ## **Logistics handled by Designer &/or WordPress Editor**
 
-5.  Social Media Message Template 
+6.  Social Media Message Template 
 
 * [Template designs](https://drive.google.com/drive/folders/1buorLan6q3wVcCfHjSPF19EY-MY5DNy2)
 
@@ -79,11 +79,11 @@ Handled by the Enterviewer when blog is imported to WordPress
 
 # **End Result**
 
-6.  Interview gets pushed via all the MP social media channels, Twitter focus 
-7.  that results on both git tickets closing:
+7.  Interview gets pushed via all the MP social media channels, Twitter focus 
+8.  that results on both git tickets closing:
 * _media ticket_  closes by the MicroProfiler who pushes via media the blog
 
-8.  Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
+9.  Wordpress editor sends announcement of Interview publishing to MP general forum as follows:
 
 *  Email to:  microprofile@googlegroups.com 
 *  Email Bccd: interviewee & interviewer email addresses, if available
