@@ -4,7 +4,7 @@
  * This wiki is populated to enable anyone to conduct such fun interviews.
 The steps below are populated by the actions of the 2 MicroProfilers, who volunteered for the very first iteration (June 2019). Future MicroProfilers, who may choose to participate on the making of such interviews, are welcomed and expected to adjust the baseline guidelines below.- [AEB](https://twitter.com/ameliaeiras) :) 
  
-## Tracing how it got started:
+## FUN Chain Tracing: how it got started
 *  [Alex Lewis into MicroProfile Interview](https://microprofile.io/2019/06/27/onboarding-interview-alex-lewis-into-microprofile/) helped launch the Onboarding of a New MicroProfiler initiative completed with [Edwin Derks- interviewer](https://twitter.com/edwinderks) & [Alex Lewis-interviewee](https://twitter.com/seekingbinary)
 *  [Edwin's Interview](https://microprofile.io/2019/08/14/onboarding-interview-edwin-derks-into-microprofile/) by David as the interviewer! :) 
 * [David's twitter re-post](https://twitter.com/GeefyGeorge/status/1161668331457392641?s=20)
