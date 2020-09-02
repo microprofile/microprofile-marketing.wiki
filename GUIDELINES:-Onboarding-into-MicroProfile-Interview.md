@@ -1,4 +1,4 @@
-# MicroProfiler to MicroProflier Interviews
+# MicroProfiler to MicroProfiler Interviews
 
  * fun chain-MicroProfilers' Welcoming Initiative that invites anyone contributing to this project ecosystem to join by #sharingIScaring participation.
  * This wiki is populated to enable anyone to conduct such fun interviews & simplify its steps.
