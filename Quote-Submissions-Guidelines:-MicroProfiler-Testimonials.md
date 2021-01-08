@@ -1,4 +1,4 @@
-##  If you are a MicroProfile Guest, Committer, Corporate, Contributor, or User, YOU are welcomed to join this quote #SharingIsCaring activity.
+##  If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, YOU are most welcomed to join this quote #SharingIsCaring activity.
 
 ###  The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
 
