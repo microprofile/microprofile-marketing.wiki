@@ -1,7 +1,7 @@
-# If you are a MicroProfile Guest, Committer, Corporate, Contributor, or User, YOU are welcomed to join the #SharingIsCaring feature.
+##  If you are a MicroProfile Guest, Committer, Corporate, Contributor, or User, YOU are welcomed to join this quote #SharingIsCaring activity.
 
-## The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
-### 
+###  The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
+
 
 ***
 1. Issue Ticket to the [MicroProfile Marketing Repository](https://github.com/eclipse/microprofile-marketing/issues)
