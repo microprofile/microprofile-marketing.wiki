@@ -1,6 +1,6 @@
-##  If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, YOU are most welcomed to join this quote #SharingIsCaring activity.
+If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, YOU are most welcomed to join the quote #SharingIsCaring activity.
 
-###  The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
+ The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
 
 
 ***
@@ -21,7 +21,7 @@
 * Corporate quotes have a bit of flexibility on the word count, as they are included in the [MPWG Prospectus](https://docs.google.com/presentation/d/1hNZ5sgmLcB76i2xPmNmWXZ9Wx39Otc0YRoj8W68FsE0/edit#slide=id.g6edf059ff0_56_0)
 
 5. Author information:
-* Name - Title - (Guest, Committer, Corporate, Contributor or User) 
+* Name - Title - (Guest, Committer, Corporate, Contributor, or User) 
 * Media link of the author’s git ID, or bio, or Twitter (voluntary)
 * Individual photo (voluntary)
 * ORG logo (Required)
