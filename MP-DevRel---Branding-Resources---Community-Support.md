@@ -17,20 +17,23 @@ If you are giving a **focused** session on MicroProfile, you qualify to be highl
 1. Submit a [New Git Issue](https://github.com/eclipse/microprofile-marketing/issues/new) 
 2. Provide the requirements below:
 
-* arrival of tickets 2 weeks before the session, have a greater chance to be pushed. 
-* 1 issue per session  **no exceptions**  submit as many as you have under individual tickets
+* The arrival of session/activities tickets 2 weeks before the event have a greater chance to be processed. **Remember** that MicroProfile continues to be run 100% by Volunteer MicroProfilers. 
+
+* One (1) issue per session/activity  **no exceptions**. You can submit as many sessions and activities as you wish under individual tickets
 * Name of the speaker
 * Title of the session
-* Personal Twitter or/& git account, if available. Multiple speakers are welcomed 
+* Personal Twitter or/& git account.  Multiple speakers are welcomed. (optional)
+* Company, if any (optional)
 * link of the event or short session abstract
 * Date/time/location or access of the session
 
-* If your session arrives earlier than the recommended 2 weeks, do still submit your request. Yet remember that there is no guarantee that your request will be processed. 
+* If your session's ticket arrives later than the recommended 2 weeks, remember that there is no guarantee that your highlight-request will be processed. We will do our best to get it out, if it is a 1 off and not a repeating occurrence. 
 
 ### Remember
 
-It is your responsability to provide the requirements to enable a successfully media push. For example, if the speaker doesn't provide a exact "tweet message" of her/his session, that request won't be make it to MP media.  
+It is your responsibility to provide the requirements above to enable a successfully media sharing.  
+For example, if you, as the speaker, do not provide an exact "tweet message", the request will not be processed.  
 
 ***
 
-Thank you for choosing to share! 
+Thank you for choosing to share your MicroProfile knowledge ! 
