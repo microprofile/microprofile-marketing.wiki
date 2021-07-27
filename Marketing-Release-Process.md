@@ -10,24 +10,23 @@ MicroProfile prioritizes scaling its process to enable any interested MicroProfi
 
 ***
 
-# Tools Require Updates:
-As listed in the MPWG Release Guidelines, there are many parts to the MP Release.
+# The below tools require attention
+As they are listed in the MPWG Release Guidelines, there are many parts to the MP Release.
 
 The [MicroProfile Community Drive](https://drive.google.com/drive/u/0/folders/0B8_67yGf9LkLOTdPeHdRRl9aWG8?resourcekey=0-vOqlGHzf3OkGgD1DMMsq0g) host the templates for all Release tasks.
 
-###  [MPWG Marketing Release Guidelines_Drive](https://docs.google.com/document/d/1L3ek2RNvFnzydhuLYJCVEQTumKdMGTO3-xCH73KHjNY/edit)
+* [MPWG Marketing Release Guidelines_Drive](https://docs.google.com/document/d/1L3ek2RNvFnzydhuLYJCVEQTumKdMGTO3-xCH73KHjNY/edit)
 
-### [MP Marketing Release Folders - Mktg Drive](https://drive.google.com/drive/u/0/folders/0B8_67yGf9LkLX096QUdxcTdueWs)
+* [MP Marketing Release Folders - Mktg Drive](https://drive.google.com/drive/u/0/folders/0B8_67yGf9LkLX096QUdxcTdueWs)
 
-### [Git issue collaboration](https://github.com/eclipse/microprofile-marketing/issues) are required features of the Release Process and collaboration. 
+*  [Git issue collaboration](https://github.com/eclipse/microprofile-marketing/issues) 
 
-###  Website
+*  Website
 
-### Social Media
+* Social Media
 
-### Community Forum 
-
+* Community Forum notification 
 
 ***
 
-If you are participating in an MP Release, submit PR's against this Wiki, git issues, to help **Improve/Simplify** the Release steps. 
+If you are participating in an MP Release, remember to submit PR's against this Wiki, new recommendations via git issues. You can  help **Improve/Simplify** the Release steps. 
