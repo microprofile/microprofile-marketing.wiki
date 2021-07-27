@@ -7,6 +7,7 @@ Why the same philosophy as decided on the Community call?
 MicroProfile prioritizes scaling its process to enable any interested MicroProfiler to join the Release effort and learn & help improve the process and the documentation. 
 
 # [MPWG Release Guidelines](https://docs.google.com/document/d/1L3ek2RNvFnzydhuLYJCVEQTumKdMGTO3-xCH73KHjNY/edit)
+Most important aspect is the planning and attention to deadlines so that there is no rushing & errors during a release collaboration. 
 
 ***
 
