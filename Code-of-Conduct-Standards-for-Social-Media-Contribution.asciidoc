@@ -20,18 +20,19 @@ Admin access: A = INFRA access (discontinued)
 Contributor Access: C- General
 ** Can take action on behalf of the account (Tweet, Retweet.), schedule Tweets, create lists, follow, and build collections.
  
-# COC: Twitter Media, D4
+# COC: example Twitter Media, D4
 Twitter mentions & replies using @MicroProfileIO covering the Community activity are set up via “push notifications” settings,  360 MicroProfile.
-* Re-tweetings do not focus on one vendor “alone activities” or an individual’s “sole actions”
-* Tweets do not focus on the admin/contributor “alone activities”
-* There is no “I” on the tweets 
-* @MicroProfileIO is never used to engage/reply or answer to a tweet, no matter the topic. 
+1.  Re-tweetings do not focus on one vendor “alone activities” or an individual’s “sole actions”
+2.  Tweets do not focus on the admin/contributor “alone activities”
+3.  There is no “I” on the tweets 
+4.  @MicroProfileIO is never used to engage/reply or answer to a tweet, no matter the topic. 
 
-*Outbound communication only*
+Outbound communication only
 * The A/C (Admin/Contributor) owns what she/he says &  never hides behind the MP handle
 * The A/C doesn’t send private messages nor replies to private messages
 * The A/C never blocks anyone, no matter the reason
-* The A/C never follows
+* The A/C never follows 
+
 
 
 
