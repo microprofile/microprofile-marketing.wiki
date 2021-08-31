@@ -1,6 +1,6 @@
 
 # Tracking
-Infra spreadsheet Admin inventory https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=0[tracking]. The spreadsheet publicly lists all the MicroProfilers, who are Infra-Admins. Those MicroProfilers help maintain the diverse tools for the MicroProfile project.
+Infra spreadsheet [Admin Inventory](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=0). The spreadsheet publicly lists all the MicroProfilers, who are Infra-Admins. Those MicroProfilers help maintain the diverse tools for the MicroProfile project.
 
 ## Access
 _MicroProfile doesn't provide passwords for individual access to its media accounts_
