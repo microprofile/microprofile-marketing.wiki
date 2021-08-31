@@ -1,1 +1,0 @@
-[INFORMAL MICROPROFILE [example TWITTER]  CODE OF CONDUCT](https://docs.google.com/document/d/1O-p8HJxs13WEZs8Sl2NNrLuh4ofRngV_EKMDJJYa91g/edit)

@@ -1,0 +1,18 @@
+# COC: The Media Standards: D4
+
+Traced via the Infra spreadsheet Admin inventory tracking: https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=0. The spreadsheet publicly lists all the MicroProfilers, who are Infra-Admins. Those MicroProfilers help maintain the diverse tools for the MicroProfile project.
+
+## Tools Use & Access
+
+* TwitterDeck, https://tweetdeck.twitter.com,  for providing General Contributor access to publish content via Twitter. Most common access.
+
+Admin access: A = INFRA access
+** Can invite others to access the account as admins or contributors.
+** Can take action on behalf of the team account (Tweet & Retweet), schedule Tweets, create lists, and build collections etc
+
+Contributor Access: C- General
+** Can take action on behalf of the team account (Tweet, Retweet.), schedule Tweets, create lists, and build collections.
+ 
+
+* Hootsuite connects MP facebook, Twitter & LinkedIn accounts. When granted, it provides the MicroProfiler with Admin Contributor access to schedule yearly posts, adjust or delete posts, invite others, etc.  Strategically protected to limit access given the bandwidth and the actual use.
+    
