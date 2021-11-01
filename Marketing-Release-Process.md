@@ -33,7 +33,7 @@ Once the MP Community zeroes on a release date, the technical and marketing rele
 ## Marketing Repo
 For each task listed below, a git issue under the [MP Marketing Repo](https://github.com/eclipse/microprofile-marketing/issues) is required (no exceptions).  **No private collaboration nor private pull**.
 
-[Place holder for git issue template with the 8 tasks below] - WIP
+[CheckList Git Issue: Platform Release Marketing Request](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=platform+release+mareking+%3Abulb%3A&template=01-platform-release-marketing-request.md&title=)
 
 1. Update (a task for the technical MicroProfiler) the MicroProfile presentation to contain the new capabilities added/updated by the new release
 * Create a sub-directory in the[Releases Directory](https://drive.google.com/open?id=1LgxGyXwOjpJMkWBZZ5eVm8JpfLA7heS4) and name it something that indicates the release, e.g. “[MicroProfile 4.1 Release](https://drive.google.com/drive/u/0/folders/15pQ2xysv9mt-Ne5S7WSyfJD4HJOz3gLG)” folder to host the Presentation and the Announcement’s blog
