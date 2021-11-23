@@ -1,4 +1,4 @@
-The MicroProfile Working Group in a member of the +17 Eclipse Foundation projects. Below are the GitHub IDs of the Foundation individuals that ought to be contacted, when required: 
+The MicroProfile Working Group is a member of the Eclipse Foundation projects. Below are the GitHub IDs of the Foundation individuals that ought to be contacted via git issues, when required: 
 
 # Ops Support: 
 Working Group Operations and Governance (provided by the EMO)
