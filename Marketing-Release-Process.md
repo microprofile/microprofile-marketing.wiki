@@ -26,9 +26,10 @@ Once the MP Community zeroes on a release date, the technical and marketing rele
 3. Draft a release announcement blog post using a template (technical person)
 4. Update MicroProfile homepage with release announcement design card
 5. Edit/Publish release announcement blog post on the MicroProfile Blog
-6. Announce the release on social media using Hootsuite (Twitter, Linkedin, Facebook)
-7. Write an update to the MP Community Forum about the release
-8. Update the MP Calendar with the Release Date (committer)
+7. Add the blog link announcement to the https://github.com/eclipse/microprofile/releases description (committer)
+8. Announce the release on social media using Hootsuite (Twitter, Linkedin, Facebook)
+9. Write an update to the MP Community Forum about the release
+10. Update the MP Calendar with the Release Date (committer)
 
 ## Marketing Repo
 For each task listed below, a git issue under the [MP Marketing Repo](https://github.com/eclipse/microprofile-marketing/issues) is required (no exceptions).  **No private collaboration nor private pull**.
