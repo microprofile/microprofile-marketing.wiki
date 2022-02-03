@@ -16,7 +16,7 @@ You qualify to be highlighted if you give a **focused** session on MicroProfile.
 1. Submit a [New Git Issue](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Sessions&template=MicroProfiler+Social+Media+Activity+Highlight.md&title=%5BSocial+Media%5D+Name+of+Event+-+Talk%5D) 
 
 ## 
-If your session's ticket arrives 1 week or so to the event, there is no guarantee of the MP media highlight request will be processed. MicroProfilers volunteering in media might do best to get it out on time if it is a one-off late request and not a repeating occurrence. 
+If your session's ticket arrives 1 week or so to the event, there is no guarantee that the MP media highlight request will be processed. MicroProfilers volunteering in media might do best to get it out on time if it is a one-off late request and not a repeating occurrence. 
 
 ***
 
