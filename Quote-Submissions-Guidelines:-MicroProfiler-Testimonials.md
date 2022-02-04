@@ -1,10 +1,10 @@
-If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, YOU are most welcomed to join the quote #SharingIsCaring activity.
+If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, YOU are most welcome to join the quote #SharingIsCaring activity.
 
  The MicroProfilers' quotes rotate under the MicroProfile Working Group, [MPWG Page](https://microprofile.io/workinggroup/).  
 
 
 ***
-1. Issue Ticket to the [MicroProfile Marketing Repository](https://github.com/eclipse/microprofile-marketing/issues)
+1. Issue Ticket to the [MicroProfiler Quote Testimonials](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Quotes&template=MicroProfiler+Quote+Testimonials.md&title=%5BQuote+Submission%5D+Name+of+Guest%2C+Committer%2C+Corporate%2C+Contributor+or+User)
 *  The submitter must have a GitHub account associated with contributions to MicroProfile
 
 2. The subject of the ticket
@@ -16,13 +16,13 @@ If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, 
 
 4. Quote word count:
 * Max 60 words
-* Add the word-count to the issue
+* Add the word count to the issue
 * The Quote review might be delayed if the word count surpasses 60 words
 * Corporate quotes have a bit of flexibility on the word count, as they are included in the [MPWG Prospectus](https://docs.google.com/presentation/d/1hNZ5sgmLcB76i2xPmNmWXZ9Wx39Otc0YRoj8W68FsE0/edit#slide=id.g6edf059ff0_56_0)
 
 5. Author information:
 * Name - Title - (Guest, Committer, Corporate, Contributor, or User) 
-* Media link of the author’s git ID, or bio, or Twitter (voluntary)
+* Media link of the author's git ID, or bio, or Twitter (voluntary)
 * Individual photo (voluntary)
 * ORG logo (Required)
 
