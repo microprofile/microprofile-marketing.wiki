@@ -32,7 +32,7 @@ If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, 
 * Happens in the issue with the Author and a volunteer reviewer
 
 8. Quote [Quote tracking ](https://drive.google.com/drive/u/0/folders/1qQ3hdQ5AZS8M9GcCJ05UaO0ozXbJLlb4):
-* The [MP quote inventory](https://docs.google.com/spreadsheets/d/14iCNpzj7BpvntOKG3u2ooEa-7LFceZTqk9OmqVqbDog/edit#gid=1123045040)](https://docs.google.com/spreadsheets/d/14iCNpzj7BpvntOKG3u2ooEa-7LFceZTqk9OmqVqbDog/edit#gid=1946347003) is managed by the quote reviewers
+* The [Approved Quotes](https://docs.google.com/spreadsheets/d/14iCNpzj7BpvntOKG3u2ooEa-7LFceZTqk9OmqVqbDog/edit#gid=1123045040) is managed by the quote reviewers
 * The [Quote Review:  Up to 60 words](https://docs.google.com/document/d/1lU9NKqA4XlxQ1SjHBvmFI_8KUqoZVYxbJC9BvwWajGU/edit#) enables the quote review
 * Reviewers import the quotes to the website after quote review is completed 
 
