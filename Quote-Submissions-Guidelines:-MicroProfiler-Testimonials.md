@@ -3,8 +3,7 @@ If you are a MicroProfile Guest, Committer, Organization, Contributor, or User, 
  The MicroProfilers' [quotes](https://microprofile.io/workinggroup/#testimonials)
 
 ***
-1. Issue Ticket to the [MicroProfiler Quote Testimonials](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Quotes&template=MicroProfiler+Quote+Testimonials.md&title=%5BQuote+Submission%5D+Name+of+Guest%2C+Committer%2C+Corporate%2C+Contributor+or+User)
-*  The submitter must have a GitHub account associated with contributions to MicroProfile
+1. Issue Ticket to the [MicroProfiler Quote Testimonials](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Quotes&template=MicroProfiler+Quote+Testimonials.md&title=%5BQuote+Submission%5D+Name+of+Guest%2C+Committer%2C+Corporate%2C+Contributor+or+User) **by**
 *  Sharing the quote directly into the Google Drive  [Quote Testimonial:  Up to 60 words  #SharingIsCaring ](https://docs.google.com/document/d/1lU9NKqA4XlxQ1SjHBvmFI_8KUqoZVYxbJC9BvwWajGU/edit#) allows faster content review. 
 
 2. The subject of the ticket
